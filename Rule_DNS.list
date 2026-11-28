@@ -113,8 +113,8 @@ IP-CIDR,77.88.8.2/32,no-resolve
 IP-CIDR,77.88.8.7/32,no-resolve
 IP-CIDR,77.88.8.3/32,no-resolve
 
-
 # > Alternate DNS
 DOMAIN-SUFFIX,alternate-dns.com
 IP-CIDR,76.76.19.19/32,no-resolve
 IP-CIDR,76.223.122.150/32,no-resolve
+
